@@ -100,9 +100,9 @@ The final Random Forest Regressor achieved the following results on the test dat
 
 | Evaluation Metric | Result |
 |---|---:|
-| R² Score | 0.7968 (79.68%) |
-| RMSE | 0.5160 |
-| MAE | 0.3392 |
+R² Score: 0.8048 (80.48%)
+RMSE: 0.5057
+MAE: 0.3284
 
 ### Performance Analysis
 
