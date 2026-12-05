@@ -1,4 +1,3 @@
-
 # 🏠 House Price Prediction Using Machine Learning
 
 ## 📌 Project Overview
@@ -21,7 +20,7 @@ The project covers data exploration, preprocessing, feature engineering, model t
 - **Dataset:** California Housing Dataset
 - **Source:** Scikit-learn
 
-| Dataset Details | Information |
+| **Dataset Details** | **Information** |
 |---|---|
 | Total Records | 20,640 |
 | Original Features | 8 |
@@ -48,7 +47,7 @@ Two additional features were created using feature engineering:
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose |
+| **Technology** | **Purpose** |
 |---|---|
 | Python | Programming language |
 | Pandas | Data manipulation |
@@ -100,7 +99,7 @@ A mean-based regression model was used as a reference to compare the performance
 
 The final Random Forest Regressor achieved the following results on the test dataset:
 
-| Evaluation Metric | Result |
+| **Evaluation Metric** | **Result** |
 |---|---:|
 | R² Score | 0.8048 (80.48%) |
 | RMSE | 0.5057 |
@@ -120,21 +119,31 @@ The final Random Forest Regressor achieved the following results on the test dat
 
 Shows the distribution of median house values in the dataset.
 
+![House Price Distribution](house_price_distribution.png)
+
 ### 2. Income vs House Price
 
 Shows the relationship between median income and median house value.
+
+![Income vs House Price](income_vs_house_price.png)
 
 ### 3. Correlation Heatmap
 
 Displays the correlation between different housing features.
 
+![Correlation Heatmap](correlation_heatmap.png)
+
 ### 4. Actual vs Predicted House Prices
 
 Compares actual house values with the values predicted by the selected model.
 
+![Actual vs Predicted](actual_vs_predicted.png)
+
 ### 5. Feature Importance
 
 Shows the relative contribution of different features to the Random Forest model's predictions.
+
+![Feature Importance](feature_importance.png)
 
 ## 📂 Project Structure
 
@@ -176,4 +185,6 @@ The predictions are intended for educational purposes and should not be treated 
 
 - **GitHub:** aayusha-j
 - **Project:** CodeNova AI/ML Internship Program
+
+⭐ If you find this project useful, feel free to explore the repository!
 
