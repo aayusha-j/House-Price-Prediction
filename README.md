@@ -1,3 +1,4 @@
+
 # 🏠 House Price Prediction Using Machine Learning
 
 ## 📌 Project Overview
@@ -17,8 +18,8 @@ The project covers data exploration, preprocessing, feature engineering, model t
 
 ## 📊 Dataset Information
 
-**Dataset:** California Housing Dataset  
-**Source:** Scikit-learn
+- **Dataset:** California Housing Dataset
+- **Source:** Scikit-learn
 
 | Dataset Details | Information |
 |---|---|
@@ -31,14 +32,14 @@ The project covers data exploration, preprocessing, feature engineering, model t
 
 ### Features Used
 
-- MedInc: Median income
-- HouseAge: Median house age
-- AveRooms: Average number of rooms
-- AveBedrms: Average number of bedrooms
-- Population: Population of the area
-- AveOccup: Average household occupancy
-- Latitude: Geographic latitude
-- Longitude: Geographic longitude
+- **MedInc:** Median income
+- **HouseAge:** Median house age
+- **AveRooms:** Average number of rooms
+- **AveBedrms:** Average number of bedrooms
+- **Population:** Population of the area
+- **AveOccup:** Average household occupancy
+- **Latitude:** Geographic latitude
+- **Longitude:** Geographic longitude
 
 Two additional features were created using feature engineering:
 
@@ -86,9 +87,10 @@ A supervised learning algorithm used to predict continuous numerical values by i
 An ensemble learning algorithm that combines multiple decision trees to improve prediction performance.
 
 The final Random Forest model was configured with:
-- Number of trees: 30
-- Maximum depth: 15
-- Random state: 42
+
+- **Number of trees:** 30
+- **Maximum depth:** 15
+- **Random state:** 42
 
 ### 3. Baseline Model
 
@@ -103,14 +105,14 @@ The final Random Forest Regressor achieved the following results on the test dat
 | R² Score | 0.8048 (80.48%) |
 | RMSE | 0.5057 |
 | MAE | 0.3284 |
+
 ### Performance Analysis
 
-- The model achieved an R² score of approximately 79.68%.
+- The model achieved an R² score of approximately **80.48%**.
 - RMSE measures the prediction error and gives greater weight to larger errors.
 - MAE represents the average absolute prediction error.
 - The Random Forest model was selected as the final model.
-
-The target variable is measured in units of $100,000. Therefore, the RMSE and MAE values are also expressed in those units.
+- The target variable is measured in units of $100,000. Therefore, the RMSE and MAE values are also expressed in those units.
 
 ## 📊 Data Visualizations
 
@@ -118,31 +120,21 @@ The target variable is measured in units of $100,000. Therefore, the RMSE and MA
 
 Shows the distribution of median house values in the dataset.
 
-![House Price Distribution](house_price_distribution.png)
-
 ### 2. Income vs House Price
 
 Shows the relationship between median income and median house value.
-
-![Income vs House Price](income_vs_house_price.png)
 
 ### 3. Correlation Heatmap
 
 Displays the correlation between different housing features.
 
-![Correlation Heatmap](correlation_heatmap.png)
-
 ### 4. Actual vs Predicted House Prices
 
 Compares actual house values with the values predicted by the selected model.
 
-![Actual vs Predicted](actual_vs_predicted.png)
-
 ### 5. Feature Importance
 
 Shows the relative contribution of different features to the Random Forest model's predictions.
-
-![Feature Importance](feature_importance.png)
 
 ## 📂 Project Structure
 
@@ -182,10 +174,6 @@ The predictions are intended for educational purposes and should not be treated 
 
 **Aayusha Jagtap**
 
-GitHub: [aayusha-j](https://github.com/aayusha-j)
+- **GitHub:** aayusha-j
+- **Project:** CodeNova AI/ML Internship Program
 
-**Project:** CodeNova AI/ML Internship Program
-
----
-
-⭐ If you find this project useful, feel free to explore the repository!
